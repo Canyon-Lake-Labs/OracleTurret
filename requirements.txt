@@ -1,0 +1,6 @@
+discord.py>=2.3
+aiohttp>=3.9
+psutil
+pyotp
+cryptography
+yt-dlp

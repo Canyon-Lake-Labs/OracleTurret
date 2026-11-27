@@ -1,0 +1,3 @@
+# Preferred: export DISCORD_TOKEN=...
+# Fallback: put the bot token on the first line of key.txt.
+# Never commit key.txt.
