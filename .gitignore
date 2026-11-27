@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+key.txt
+whitelist.txt
+channelids.txt
+*.log
